@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="7.0.1" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="6.6.2" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="InventoryManagement">
+      <HintPath>..\..\..\Documents\GitHub\Item-Inventory-Management\bin\Debug\net8.0\InventoryManagement.dll</HintPath>
+    </Reference>
+    <Reference Include="InventoryService">
+      <HintPath>..\..\..\Documents\GitHub\Item-Inventory-Management\bin\Debug\net8.0\InventoryService.dll</HintPath>
+    </Reference>
+    <Reference Include="InventoyObject">
+      <HintPath>..\..\..\Documents\GitHub\Item-Inventory-Management\bin\Debug\net8.0\InventoyObject.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
