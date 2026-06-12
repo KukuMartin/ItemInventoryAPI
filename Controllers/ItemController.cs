@@ -90,7 +90,14 @@ namespace ItemInventoryAPI.Controllers
         [HttpGet("{name}")]
         public ActionResult<Item> GetItem(string name)
         {
-            return service.search(name);
+            var item = service.search(name);
+
+            if (item == null)
+            {
+                return NotFound();
+            }
+
+            return Ok(item);
         }
     }
 }
