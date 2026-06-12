@@ -58,7 +58,7 @@ namespace ItemInventoryAPI.Controllers
         }
 
         [HttpPatch("{name}/add")]
-        public IActionResult AddAmount(string name, int amount)
+        public IActionResult AddAmount(string name, [FromBody] int amount)
         {
             var itemExist = service.exist(name);
 
@@ -73,7 +73,7 @@ namespace ItemInventoryAPI.Controllers
         }
 
         [HttpPatch("{name}/remove")]
-        public IActionResult RemoveAmmount(string name, int amount)
+        public IActionResult RemoveAmmount(string name, [FromBody] int amount)
         {
             var itemExist = service.exist(name);
 
